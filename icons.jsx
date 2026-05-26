@@ -1,0 +1,45 @@
+// Icon set — thin line, gold accent. Custom outlines, no clip-art.
+const I = {
+  Logo: ({ size = 38 }) => (
+    <svg width={size} height={size} viewBox="0 0 40 40" fill="none">
+      <path d="M20 4c-6 2-10 6-10 12 0 4 2 7 5 9-3-1-5-3-7-5 2 8 8 14 12 16 4-2 10-8 12-16-2 2-4 4-7 5 3-2 5-5 5-9 0-6-4-10-10-12z" stroke="#c9a36a" strokeWidth="1.2" fill="none" />
+      <path d="M20 11v18" stroke="#c9a36a" strokeWidth="1" />
+    </svg>
+  ),
+  ChevronDown: ({ size = 20 }) => (
+    <svg width={size} height={size} viewBox="0 0 20 20" fill="none"><path d="M5 8l5 5 5-5" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/></svg>
+  ),
+  ChevronLeft: () => (<svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M11 4L6 9l5 5" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/></svg>),
+  ChevronRight: () => (<svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M7 4l5 5-5 5" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/></svg>),
+  Phone: ({ size = 18 }) => (<svg width={size} height={size} viewBox="0 0 20 20" fill="none"><path d="M16.5 14v2.5a1 1 0 01-1.1 1A14 14 0 013 5.6 1 1 0 014 4.5h2.5a1 1 0 011 .85l.5 2.5a1 1 0 01-.3 1L6.5 10a12 12 0 003.5 3.5l1.2-1.2a1 1 0 011-.3l2.5.5a1 1 0 01.8 1z" stroke="currentColor" strokeWidth="1.3" strokeLinecap="round" strokeLinejoin="round"/></svg>),
+  WhatsApp: ({ size = 22 }) => (<svg width={size} height={size} viewBox="0 0 24 24" fill="#fff"><path d="M19.05 4.91A10 10 0 0012.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.86 9.86 0 004.73 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01zM12.04 20.15c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.26 8.26 0 011.27-9.91 8.21 8.21 0 0111.65 0 8.21 8.21 0 010 11.65 8.21 8.21 0 01-5.93 2.12zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.16.25-.64.81-.79.97-.14.16-.29.18-.54.06-.25-.12-1.04-.38-1.99-1.23-.74-.65-1.23-1.46-1.38-1.71-.14-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.14.16-.25.25-.41.08-.16.04-.31-.02-.43-.06-.12-.56-1.35-.77-1.85-.2-.48-.41-.42-.56-.42l-.48-.01a.92.92 0 00-.67.31c-.23.25-.87.85-.87 2.08 0 1.23.89 2.41 1.02 2.58.12.16 1.76 2.69 4.26 3.77.59.26 1.06.41 1.42.52.6.19 1.14.16 1.57.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.08.14-1.18-.06-.1-.23-.16-.48-.28z"/></svg>),
+  Star: ({ size = 16 }) => (<svg width={size} height={size} viewBox="0 0 16 16" fill="currentColor"><path d="M8 1l2.06 4.47L15 6.18l-3.5 3.42.83 4.87L8 12.18l-4.33 2.29.83-4.87L1 6.18l4.94-.71L8 1z"/></svg>),
+  Clock: ({ size = 18 }) => (<svg width={size} height={size} viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="8" stroke="currentColor" strokeWidth="1.3"/><path d="M10 6v4l2.5 1.5" stroke="currentColor" strokeWidth="1.3" strokeLinecap="round"/></svg>),
+  Plate: ({ size = 18 }) => (<svg width={size} height={size} viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="8" stroke="currentColor" strokeWidth="1.3"/><circle cx="10" cy="10" r="4" stroke="currentColor" strokeWidth="1.3"/><path d="M10 6V2M14 10h4M10 18v-4M2 10h4" stroke="currentColor" strokeWidth="1.3" strokeLinecap="round"/></svg>),
+  Leaf: ({ size = 18 }) => (<svg width={size} height={size} viewBox="0 0 20 20" fill="none"><path d="M3 17S4 8 10 5s7-2 7-2-1 8-6 11-8 3-8 3z" stroke="currentColor" strokeWidth="1.3" strokeLinejoin="round"/><path d="M3 17L12 8" stroke="currentColor" strokeWidth="1.3" strokeLinecap="round"/></svg>),
+  Sofa: ({ size = 18 }) => (<svg width={size} height={size} viewBox="0 0 20 20" fill="none"><path d="M3 11v4M17 11v4M3 12h14M5 12V8a2 2 0 012-2h6a2 2 0 012 2v4" stroke="currentColor" strokeWidth="1.3" strokeLinecap="round" strokeLinejoin="round"/><path d="M3 13c0-1 .5-2 2-2h10c1.5 0 2 1 2 2" stroke="currentColor" strokeWidth="1.3"/></svg>),
+  Mic: ({ size = 18 }) => (<svg width={size} height={size} viewBox="0 0 20 20" fill="none"><rect x="7" y="2" width="6" height="10" rx="3" stroke="currentColor" strokeWidth="1.3"/><path d="M4 10a6 6 0 0012 0M10 16v2M7 18h6" stroke="currentColor" strokeWidth="1.3" strokeLinecap="round"/></svg>),
+  Hall: ({ size = 18 }) => (<svg width={size} height={size} viewBox="0 0 20 20" fill="none"><path d="M3 17V8l7-4 7 4v9M3 17h14M7 17v-5h6v5" stroke="currentColor" strokeWidth="1.3" strokeLinejoin="round"/></svg>),
+  Delivery: ({ size = 18 }) => (<svg width={size} height={size} viewBox="0 0 20 20" fill="none"><rect x="2" y="6" width="9" height="8" stroke="currentColor" strokeWidth="1.3"/><path d="M11 9h4l3 3v2h-7" stroke="currentColor" strokeWidth="1.3" strokeLinejoin="round"/><circle cx="6" cy="15" r="1.5" stroke="currentColor" strokeWidth="1.3"/><circle cx="14" cy="15" r="1.5" stroke="currentColor" strokeWidth="1.3"/></svg>),
+  Heart: ({ size = 22 }) => (<svg width={size} height={size} viewBox="0 0 24 24" fill="none"><path d="M12 21s-7-4.5-9.5-9C1 9 2 5 6 5c2 0 3.5 1.5 4 2 .5-.5 2-2 4-2 4 0 5 4 3.5 7-2.5 4.5-9.5 9-9.5 9z" stroke="currentColor" strokeWidth="1.4" strokeLinejoin="round"/></svg>),
+  Briefcase: ({ size = 22 }) => (<svg width={size} height={size} viewBox="0 0 24 24" fill="none"><rect x="3" y="8" width="18" height="12" rx="2" stroke="currentColor" strokeWidth="1.4"/><path d="M9 8V6a2 2 0 012-2h2a2 2 0 012 2v2M3 13h18" stroke="currentColor" strokeWidth="1.4"/></svg>),
+  Cake: ({ size = 22 }) => (<svg width={size} height={size} viewBox="0 0 24 24" fill="none"><path d="M4 21V12a2 2 0 012-2h12a2 2 0 012 2v9M4 15h16M12 10V6M9 4c0 1.5 3 1.5 3 0M12 4c0 1.5 3 1.5 3 0" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round"/></svg>),
+  Crown: ({ size = 22 }) => (<svg width={size} height={size} viewBox="0 0 24 24" fill="none"><path d="M3 8l3 8h12l3-8-5 3-4-6-4 6-5-3z" stroke="currentColor" strokeWidth="1.4" strokeLinejoin="round"/><path d="M6 19h12" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round"/></svg>),
+  Cap: ({ size = 22 }) => (<svg width={size} height={size} viewBox="0 0 24 24" fill="none"><path d="M12 4L2 9l10 5 10-5-10-5z" stroke="currentColor" strokeWidth="1.4" strokeLinejoin="round"/><path d="M6 11v5c0 1.5 3 3 6 3s6-1.5 6-3v-5M22 9v6" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round"/></svg>),
+  Check: ({ size = 16 }) => (<svg width={size} height={size} viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3 3 7-7" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/></svg>),
+  Pin: ({ size = 22 }) => (<svg width={size} height={size} viewBox="0 0 24 24" fill="none"><path d="M12 22s-7-7-7-13a7 7 0 0114 0c0 6-7 13-7 13z" stroke="currentColor" strokeWidth="1.4"/><circle cx="12" cy="9" r="2.5" stroke="currentColor" strokeWidth="1.4"/></svg>),
+  Route: ({ size = 18 }) => (<svg width={size} height={size} viewBox="0 0 20 20" fill="none"><path d="M6 4v8a2 2 0 002 2h4a2 2 0 012 2v0a2 2 0 01-2 2H4" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round"/><circle cx="6" cy="3" r="2" stroke="currentColor" strokeWidth="1.4"/><circle cx="14" cy="17" r="2" stroke="currentColor" strokeWidth="1.4"/></svg>),
+  IG: () => (<svg width="18" height="18" viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" strokeWidth="1.4"/><circle cx="12" cy="12" r="4" stroke="currentColor" strokeWidth="1.4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>),
+  VK: () => (<svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M21 8.4c.1-.4 0-.7-.6-.7h-2c-.5 0-.7.2-.9.6 0 0-1.1 2.6-2.6 4.3-.5.5-.7.7-1 .7s-.4-.2-.4-.6V8.4c0-.5-.1-.7-.5-.7H10c-.3 0-.5.2-.5.4 0 .5.7.6.8 2v3c0 .6-.1.7-.4.7-.7 0-2.4-2.6-3.4-5.5-.2-.5-.4-.7-.9-.7H3.6c-.5 0-.6.2-.6.5 0 .5.7 3.3 3.3 7 1.8 2.6 4.3 4 6.5 4 1.4 0 1.5-.3 1.5-.8v-1.8c0-.6.1-.7.5-.7.3 0 .8.2 1.9 1.3 1.3 1.3 1.5 1.9 2.2 1.9h2c.5 0 .8-.3.6-.8-.2-.7-.9-1.7-1.8-2.9-.5-.6-1.2-1.3-1.4-1.6-.3-.4-.2-.6 0-1 0 0 2.6-3.6 2.7-4.9z"/></svg>),
+  TG: () => (<svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M21.5 4L2.6 11.3c-1.3.5-1.3 1.2-.2 1.5l4.8 1.5L18.4 7c.5-.3 1 .1.6.4l-9 8.2-.3 5c.5 0 .7-.2.9-.5l2.3-2.2 4.7 3.5c.9.5 1.5.2 1.7-.8L22.8 5c.3-1.2-.4-1.7-1.3-1z"/></svg>),
+  Mail: () => (<svg width="20" height="20" viewBox="0 0 20 20" fill="none"><rect x="2" y="4" width="16" height="12" rx="2" stroke="currentColor" strokeWidth="1.4"/><path d="M3 6l7 5 7-5" stroke="currentColor" strokeWidth="1.4"/></svg>),
+  Max: ({ size = 18 }) => (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="none">
+      <path d="M4 5h16a2 2 0 012 2v8a2 2 0 01-2 2h-9l-5 4v-4H4a2 2 0 01-2-2V7a2 2 0 012-2z" stroke="currentColor" strokeWidth="1.5" strokeLinejoin="round"/>
+      <path d="M7.5 14V9l2.5 3 2.5-3v5M14.5 14V9h2.5a1.5 1.5 0 010 3h-2.5M17 12l1.5 2" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/>
+    </svg>
+  ),
+  Sparkle: ({ size = 14 }) => (<svg width={size} height={size} viewBox="0 0 14 14" fill="currentColor"><path d="M7 0l1 5 5 1-5 1-1 5-1-5-5-1 5-1z"/></svg>),
+};
+
+window.I = I;
